@@ -1,0 +1,6 @@
+{
+  "name": "Good Morning, Vaishnovi",
+  "description": "An interactive animated morning storybook with cute baby character scenes, funny loving quotes, soothing background music, and a playful Love or Hate surprise made for Vaishnovi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
